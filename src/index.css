@@ -38,6 +38,12 @@ button {
     gap: 8px;
 }
 
+.form-options>div {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+
 .form-block {
     display: flex;
     flex-direction: column;

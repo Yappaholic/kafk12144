@@ -13,14 +13,20 @@ const Form = () => {
                 clicked === false ?
                     <>
                         <form className="form-options">
-                            <label htmlFor="input">Input amount</label>
-                            <Input name="number" ref={input} />
+                            <div>
+                                <label htmlFor="input">Input</label>
+                                <Input name="number" ref={input} />
+                            </div>
 
-                            <label htmlFor="textarea">Textarea amount</label>
-                            <Input name="textarea" ref={textarea} />
+                            <div>
+                                <label htmlFor="textarea">Textarea</label>
+                                <Input name="textarea" ref={textarea} />
+                            </div>
 
-                            <label htmlFor="checkbox">Checkbox amount</label>
-                            <Input name="checkbox" ref={checkbox} />
+                            <div>
+                                <label htmlFor="checkbox">Checkbox</label>
+                                <Input name="checkbox" ref={checkbox} />
+                            </div>
                         </form>
                         <button
                             type="button"
