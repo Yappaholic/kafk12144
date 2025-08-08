@@ -7,6 +7,12 @@ const Form = () => {
     const textarea = useRef<number>(0);
     const checkbox = useRef<number>(0);
     const [clicked, setClicked] = useState(false);
+    function reset() {
+        input.current = 0;
+        textarea.current = 0;
+        checkbox.current = 0;
+        setClicked(false);
+    }
     return (
         <div className="form-block">
             {
@@ -46,7 +52,7 @@ const Form = () => {
                         <button
                             type="button"
                             className="button"
-                            onClick={() => setClicked(false)}
+                            onClick={() => reset()}
                         >
                             Go back
                         </button>
