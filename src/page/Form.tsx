@@ -2,12 +2,6 @@ import { useRef, useState } from "react"
 import Input from "../shared/Input";
 import FormResult from "../shared/FormResult";
 
-interface FormProps {
-    input: number,
-    textarea: number,
-    checkbox: number,
-}
-
 const Form = () => {
     const input = useRef<number>(0);
     const textarea = useRef<number>(0);
