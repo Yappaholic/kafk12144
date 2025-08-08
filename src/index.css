@@ -1,13 +1,45 @@
 body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+    font-size: 1.5rem;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100svh;
+    min-width: 100svw;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+        'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+        sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.button {
+    border: 1px solid dodgerblue;
+    padding: 8px;
+    background-color: dodgerblue;
+    color: white;
+    text-decoration: none;
+    transition: 0.2s;
+    border-radius: 8px;
+}
+
+.button:hover {
+    background-color: midnightblue;
+}
+
+button {
+    font-size: 1.2rem;
+}
+
+.form-options {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-block {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
 }

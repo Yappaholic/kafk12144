@@ -3,8 +3,8 @@ import { Link } from 'react-router';
 
 function App() {
     return (
-        <div className="App">
-            <Link to="/form" className="form-button">FORM</Link>
+        <div>
+            <Link to="/form" className="button">FORM</Link>
         </div>
     );
 }
